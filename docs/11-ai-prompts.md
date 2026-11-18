@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: 11-ai-prompts.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Maintains curated system prompts and workflow templates for AI-assisted brainstorming, script structuring, and hook iteration.
+============================================================================== -->
+
 # 11 AI Prompts
 
 Last updated: September 14, 2026

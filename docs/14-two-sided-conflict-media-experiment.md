@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: 14-two-sided-conflict-media-experiment.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Designs a controlled experiment to measure engagement dynamics around dual-perspective technical and architectural debates.
+============================================================================== -->
+
 # 14 Two-Sided Conflict Media Experiment
 
 Last updated: September 14, 2026

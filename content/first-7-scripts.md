@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: first-7-scripts.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Contains production-ready video and editorial script drafts exploring tech independence, software privacy, and digital infrastructure.
+============================================================================== -->
+
 # First 7 Scripts
 
 Last updated: September 14, 2026

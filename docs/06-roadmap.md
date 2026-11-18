@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: 06-roadmap.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Outlines the phased milestone schedule and strategic objectives across quarterly planning horizons for channel expansion.
+============================================================================== -->
+
 # 06 Roadmap
 
 Last updated: September 14, 2026

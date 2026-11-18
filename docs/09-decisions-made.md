@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: 09-decisions-made.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Catalogs architectural and editorial decisions, recording historical rationale, tradeoffs, and accepted compromises.
+============================================================================== -->
+
 # 09 Decisions Made
 
 Last updated: September 14, 2026

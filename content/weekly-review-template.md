@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: weekly-review-template.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Standardizes the weekly retrospective process for measuring reach metrics, conversion funnels, and editorial lessons learned.
+============================================================================== -->
+
 # Weekly Review Template
 
 Week of:

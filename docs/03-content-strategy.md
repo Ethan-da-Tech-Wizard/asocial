@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: 03-content-strategy.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Defines core editorial pillars, target demographics, publication cadences, and thematic narratives for content distribution.
+============================================================================== -->
+
 # 03 Content Strategy
 
 Last updated: September 14, 2026

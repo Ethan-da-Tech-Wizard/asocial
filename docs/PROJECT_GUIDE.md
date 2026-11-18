@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: PROJECT_GUIDE.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Guides contributors and researchers through repository structure, working conventions, and editorial tooling.
+============================================================================== -->
+
 # Asocial — Content Operations
 
 A planning workspace for a public-awareness media project: editorial scripts, source tracking, experiments, and review templates.

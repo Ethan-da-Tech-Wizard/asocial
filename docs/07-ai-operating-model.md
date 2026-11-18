@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: 07-ai-operating-model.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Specifies the technical architecture and human-in-the-loop workflow for leveraging AI assistance in research and drafting.
+============================================================================== -->
+
 # 07 AI Operating Model
 
 Last updated: September 14, 2026

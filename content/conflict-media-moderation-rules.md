@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: conflict-media-moderation-rules.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Establishes community safety, discourse standards, and moderation guidelines for handling high-engagement technical controversy topics.
+============================================================================== -->
+
 # Conflict Media Moderation Rules
 
 Use these rules for any Israel/Palestine-related Page or post.

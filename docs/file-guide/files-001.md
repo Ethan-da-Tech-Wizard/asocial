@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: files-001.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Details granular manifest tracking and file classification breakdowns across the repository directory tree.
+============================================================================== -->
+
 # Files 1 of 1 — Asocial — Content Operations
 
 [All pages](../FILE_GUIDE.md) · [Project guide](../PROJECT_GUIDE.md)

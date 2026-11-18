@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: README.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Serves as the root documentation and entry point for the Asocial Content Operations workspace, summarizing goals, repository layout, and links.
+============================================================================== -->
+
 # Asocial — Content Operations
 
 A planning workspace for a public-awareness media project: editorial scripts, source tracking, experiments, and review templates.

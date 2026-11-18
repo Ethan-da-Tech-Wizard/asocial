@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: 04-data-and-tracking.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Documents data capture methodologies, tracker schemas, KPI measurement frameworks, and performance attribution models.
+============================================================================== -->
+
 # 04 Data And Tracking
 
 Last updated: September 14, 2026

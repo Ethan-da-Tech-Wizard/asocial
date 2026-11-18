@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: README.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Acts as the central directory index and roadmap for all internal specifications and strategy documents.
+============================================================================== -->
+
 # Social Media Monetization Project
 
 This documentation is the planning base for building a low-cost social media content operation that can grow attention and eventually become income.

@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: pre-post-checklist.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Defines the multi-point verification checklist required prior to publishing media assets, ensuring technical accuracy and brand alignment.
+============================================================================== -->
+
 # Pre-Post Checklist
 
 Use this before publishing every video.

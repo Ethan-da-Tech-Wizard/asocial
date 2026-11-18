@@ -1,3 +1,10 @@
+<!-- ==============================================================================
+# Program: PROJECT_NOTES.md
+# Programmer: Ethan-da-Tech-Wizard
+# Last Modified: November 18, 2026
+# Purpose: Provides in-depth project setup, technical notes, and architectural context for the content operations planning workspace.
+============================================================================== -->
+
 # Asocial — Content Operations
 
 A planning workspace for a public-awareness media project: editorial scripts, source tracking, experiments, and review templates.
