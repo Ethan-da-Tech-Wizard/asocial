@@ -7,12 +7,14 @@
 
 # Asocial — Content Operations
 
+[![CI](https://github.com/Ethan-da-Tech-Wizard/asocial/actions/workflows/ci.yml/badge.svg)](https://github.com/Ethan-da-Tech-Wizard/asocial/actions/workflows/ci.yml)
+
 A planning workspace for a public-awareness media project: editorial scripts, source tracking, experiments, and review templates.
 
 **Status:** Editorial planning project  
 **Built with:** Markdown and CSV
 
-[Project guide](docs/PROJECT_GUIDE.md) · [Every file explained](docs/FILE_GUIDE.md) · [Licenses and dependencies](docs/LICENSE_REVIEW.md)
+[Project guide](docs/PROJECT_GUIDE.md) · [Every file explained](docs/FILE_GUIDE.md) · [Licenses and dependencies](docs/LICENSE_REVIEW.md) · [Security policy](SECURITY.md)
 
 ## Start here
 
